@@ -1,0 +1,7 @@
+pandas>=2.0
+click>=8.1
+tabulate>=0.9
+matplotlib>=3.7
+python-dotenv>=1.0
+rich>=13.0
+pytest>=7.4
